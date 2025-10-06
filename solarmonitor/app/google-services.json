@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "382767575461",
+    "firebase_url": "https://solarenergy-63f28-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "solarenergy-63f28",
+    "storage_bucket": "solarenergy-63f28.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:382767575461:android:906c01cc5d60f04be7b84c",
+        "android_client_info": {
+          "package_name": "com.badir.solarmonitor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8VIBnftmFBZSsrv4n3pabN9D6kN9hGU0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
